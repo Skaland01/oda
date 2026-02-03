@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gave til Oda</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="gift-screen" class="gift-screen">
+      <p class="gift-hint">Trykk for å åpne</p>
+      <div class="gift-box" id="gift-box">
+        <div class="gift-lid"></div>
+        <div class="gift-body"></div>
+        <div class="gift-ribbon gift-ribbon-h"></div>
+        <div class="gift-ribbon gift-ribbon-v"></div>
+        <div class="gift-bow">
+          <span class="bow-loop bow-left"></span>
+          <span class="bow-loop bow-right"></span>
+          <span class="bow-center"></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="floating-cats" class="floating-cats" aria-hidden="true"></div>
+    <div id="floating-hearts" class="floating-hearts" aria-hidden="true"></div>
+    <div class="hearts-bg" aria-hidden="true">
+      <span class="heart" style="--i: 0"></span>
+      <span class="heart" style="--i: 1"></span>
+      <span class="heart" style="--i: 2"></span>
+      <span class="heart" style="--i: 3"></span>
+      <span class="heart" style="--i: 4"></span>
+      <span class="heart" style="--i: 5"></span>
+      <span class="heart" style="--i: 6"></span>
+      <span class="heart" style="--i: 7"></span>
+      <span class="heart" style="--i: 8"></span>
+      <span class="heart" style="--i: 9"></span>
+    </div>
+
+    <div class="valentine-container" id="valentine-container">
+      <div class="card">
+        <div class="valentine-image-wrap" id="valentine-image-wrap">
+          <div class="tenor-gif-embed" data-postid="2372218732671877338" data-share-method="host" data-aspect-ratio="0.963855" data-width="100%"><a href="https://tenor.com/view/cute-gif-2372218732671877338">Cute GIF</a> from <a href="https://tenor.com/search/cute-gifs">Cute GIFs</a></div>
+        </div>
+        <div class="valentine-image-wrap success-image-wrap" id="valentine-success-wrap" style="display: none">
+          <div class="tenor-gif-embed" data-postid="1975786729994891673" data-share-method="host" data-aspect-ratio="1.053" data-width="100%"><a href="https://tenor.com/view/peach-and-goma-goma-and-peach-cute-hug-goma-hug-gif-1975786729994891673">Peach And Goma Goma And Peach GIF</a> from <a href="https://tenor.com/search/peach-and-goma-gifs">Peach and goma GIFs</a></div>
+        </div>
+        <h1 id="valentine-title">Oda, vil du være min Valentine?</h1>
+        <div class="buttons">
+          <button id="yes-button" class="btn btn-yes">Ja</button>
+          <button id="no-button" class="btn btn-no">Nei</button>
+        </div>
+      </div>
+    </div>
+
+    <audio id="pop-sound" preload="auto">
+      <source src="https://assets.mixkit.co/active_storage/sfx/2570-pop-943.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="success-sound" preload="auto">
+      <source src="https://assets.mixkit.co/active_storage/sfx/2018-success-bell-618.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
